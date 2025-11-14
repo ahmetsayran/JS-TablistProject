@@ -1,0 +1,39 @@
+.tab-content {
+    display: none;
+    padding: 20px;
+    border-top: none;
+}
+
+.tab-container {
+    width: 80%;
+    max-width: 900px;
+    border: 1px solid #ccc;
+}
+
+.tab-menu {
+    display: flex;
+    background-color: #f1f1f1;
+}
+
+.tab-link {
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+.tab-link:hover {
+    background-color: #ddd;
+}
+
+.tab-link.active {
+    background-color: #555;
+    color: white;
+}
+
+.tab-box{
+    padding-left: 10px;
+}
